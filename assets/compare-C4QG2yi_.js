@@ -1,0 +1,1 @@
+import{x as l}from"./index-BUANBSmg.js";const n=6;function u(o){const[t,i]=l(`compare-${o}`,null),s=t??[];return{picks:t,set:i,has:e=>s.includes(e),toggle:e=>i(s.includes(e)?s.filter(c=>c!==e):[...s,e].slice(-n))}}export{n as M,u};
